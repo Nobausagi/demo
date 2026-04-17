@@ -1,0 +1,18 @@
+{
+  "title": {
+    "slideIndex": 1,
+    "useCase": "title",
+    "score": 3,
+    "sourceFile": "生成AIリテラシー研修.pptx",
+    "xmlFile": "references/tiermind/fixed-slides/title.xml",
+    "relsFile": "references/tiermind/fixed-slides/title.xml.rels"
+  },
+  "content-tpl": {
+    "slideIndex": 2,
+    "useCase": "agenda",
+    "score": 6,
+    "sourceFile": "生成AIリテラシー研修.pptx",
+    "xmlFile": "references/tiermind/fixed-slides/content-tpl.xml",
+    "relsFile": "references/tiermind/fixed-slides/content-tpl.xml.rels"
+  }
+}

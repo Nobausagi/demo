@@ -1,0 +1,91 @@
+{
+  "company": "tiermind",
+  "slideSize": {
+    "w_inch": 20.0,
+    "h_inch": 11.25
+  },
+  "colors": {
+    "primary": "0E59C2",
+    "primaryDark": "3D3D3D",
+    "accent": "C0504D",
+    "text": "1F2933",
+    "textLight": "FFFFFF",
+    "bg": "FFFFFF",
+    "topUsed": [
+      "FFFFFF",
+      "0E59C2",
+      "000000",
+      "3D3D3D",
+      "0F52A4",
+      "454545",
+      "0A69E7",
+      "7DD5FF"
+    ]
+  },
+  "fonts": {
+    "header": "Noto Sans JP Bold",
+    "body": "Noto Sans Kannada"
+  },
+  "fontSizes": {
+    "title": 28.8,
+    "heading": 25.4,
+    "subheading": 18.0,
+    "body": 23.0,
+    "caption": 11.0
+  },
+  "fixedElements": {
+    "page-number": {
+      "bbox": {
+        "x": 19.509,
+        "y": 10.628,
+        "w": 0.167,
+        "h": 0.208
+      },
+      "color": "FFFFFF",
+      "text": "1"
+    },
+    "brand-mark": {
+      "bbox": {
+        "x": 14.361,
+        "y": 0.282,
+        "w": 2.154,
+        "h": 0.468
+      },
+      "color": "FFFFFF",
+      "text": "TierMind"
+    }
+  },
+  "fixedSlides": {
+    "title": {
+      "xmlFile": "references/tiermind/fixed-slides/title.xml",
+      "relsFile": "references/tiermind/fixed-slides/title.xml.rels",
+      "useCase": "title"
+    },
+    "content-tpl": {
+      "xmlFile": "references/tiermind/fixed-slides/content-tpl.xml",
+      "relsFile": "references/tiermind/fixed-slides/content-tpl.xml.rels",
+      "useCase": "agenda"
+    }
+  },
+  "inputArchive": {
+    "pastPptxDir": "references/tiermind/past-pptx",
+    "referencesDir": "references/tiermind/references"
+  },
+  "reproductionRules": {
+    "cover": {
+      "mode": "exact-layout-reuse",
+      "source": "references/tiermind/fixed-slides/title.xml",
+      "instruction": "表紙は参照PPTXのレイアウトと装飾を完全再現し、差し替えるのは案件ごとのテキストのみ。"
+    },
+    "contentHeader": {
+      "mode": "exact-header-reuse",
+      "source": "references/tiermind/fixed-slides/content-tpl.xml",
+      "instruction": "各コンテンツスライドの上部ヘッダー帯は参照PPTXから完全再現し、ロゴ・ブランド表記・ページ番号・帯の装飾は壊さない。"
+    },
+    "bodyText": {
+      "mode": "generate-per-slide-requirement",
+      "instruction": "本文テキストは各スライドの要件に合わせて都度作成し、ヘッダー帯より下のコンテンツエリアだけを編集・生成する。"
+    }
+  },
+  "referencePptx": "references/tiermind/reference.pptx"
+}

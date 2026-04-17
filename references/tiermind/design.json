@@ -1,0 +1,651 @@
+{
+  "source": "/Users/kawaguchimasashi/claude_dev/TierMind/slide_/references/tiermind/past-pptx/生成AIリテラシー研修.pptx",
+  "slideSize": {
+    "cx_emu": 18288000,
+    "cy_emu": 10287000,
+    "w_inch": 20.0,
+    "h_inch": 11.25
+  },
+  "themeColors": {
+    "dk1": "000000",
+    "lt1": "FFFFFF",
+    "dk2": "1F497D",
+    "lt2": "EEECE1",
+    "accent1": "4F81BD",
+    "accent2": "C0504D",
+    "accent3": "9BBB59",
+    "accent4": "8064A2",
+    "accent5": "4BACC6",
+    "accent6": "F79646"
+  },
+  "topColors": [
+    {
+      "color": "FFFFFF",
+      "count": 115
+    },
+    {
+      "color": "0E59C2",
+      "count": 63
+    },
+    {
+      "color": "000000",
+      "count": 52
+    },
+    {
+      "color": "3D3D3D",
+      "count": 37
+    },
+    {
+      "color": "0F52A4",
+      "count": 36
+    },
+    {
+      "color": "454545",
+      "count": 35
+    },
+    {
+      "color": "0A69E7",
+      "count": 24
+    },
+    {
+      "color": "7DD5FF",
+      "count": 19
+    },
+    {
+      "color": "6D9BCC",
+      "count": 18
+    },
+    {
+      "color": "FEFEFE",
+      "count": 18
+    }
+  ],
+  "topFonts": [
+    {
+      "font": "Noto Sans JP Bold",
+      "count": 224
+    },
+    {
+      "font": "Helvetica World Bold",
+      "count": 46
+    },
+    {
+      "font": "Noto Sans Kannada",
+      "count": 44
+    },
+    {
+      "font": "Noto Sans JP",
+      "count": 18
+    },
+    {
+      "font": "Ubuntu",
+      "count": 13
+    }
+  ],
+  "topFontSizes": [
+    {
+      "sz_raw": 1800,
+      "pt": 18.0,
+      "count": 84
+    },
+    {
+      "sz_raw": 2300,
+      "pt": 23.0,
+      "count": 57
+    },
+    {
+      "sz_raw": 1600,
+      "pt": 16.0,
+      "count": 56
+    },
+    {
+      "sz_raw": 2877,
+      "pt": 28.8,
+      "count": 47
+    },
+    {
+      "sz_raw": 2000,
+      "pt": 20.0,
+      "count": 40
+    },
+    {
+      "sz_raw": 2299,
+      "pt": 23.0,
+      "count": 36
+    },
+    {
+      "sz_raw": 2539,
+      "pt": 25.4,
+      "count": 34
+    },
+    {
+      "sz_raw": 1100,
+      "pt": 11.0,
+      "count": 28
+    },
+    {
+      "sz_raw": 2435,
+      "pt": 24.4,
+      "count": 28
+    },
+    {
+      "sz_raw": 2499,
+      "pt": 25.0,
+      "count": 24
+    },
+    {
+      "sz_raw": 2059,
+      "pt": 20.6,
+      "count": 24
+    },
+    {
+      "sz_raw": 2480,
+      "pt": 24.8,
+      "count": 22
+    }
+  ],
+  "commonElements": [
+    {
+      "fillColor": "FFFFFF",
+      "w_inch": 2.1,
+      "h_inch": 0.5,
+      "x_inch": 17.375,
+      "y_inch": 0.26,
+      "appearsOnSlides": 17,
+      "totalSlides": 24,
+      "coverage": "71%"
+    },
+    {
+      "fillColor": "3D3D3D",
+      "w_inch": 0.2,
+      "h_inch": 0.2,
+      "x_inch": 19.509,
+      "y_inch": 10.599,
+      "appearsOnSlides": 12,
+      "totalSlides": 24,
+      "coverage": "50%"
+    }
+  ],
+  "fontRecommendations": {
+    "header": "Noto Sans JP Bold",
+    "body": "Noto Sans Kannada",
+    "topFonts": [
+      "Noto Sans JP Bold",
+      "Helvetica World Bold",
+      "Noto Sans Kannada",
+      "Noto Sans JP",
+      "Ubuntu"
+    ]
+  },
+  "placementRules": {
+    "page-number": {
+      "bbox": {
+        "x": 19.509,
+        "y": 10.628,
+        "w": 0.167,
+        "h": 0.208
+      },
+      "coverage": "83%",
+      "sampleText": "1"
+    },
+    "brand-mark": {
+      "bbox": {
+        "x": 14.361,
+        "y": 0.282,
+        "w": 2.154,
+        "h": 0.468
+      },
+      "coverage": "71%",
+      "sampleText": "TierMind"
+    }
+  },
+  "fixedElements": [
+    {
+      "role": "page-number",
+      "coverage": "83%",
+      "bbox": {
+        "x": 19.509,
+        "y": 10.628,
+        "w": 0.167,
+        "h": 0.208
+      },
+      "fillColor": "FFFFFF",
+      "text": "1"
+    },
+    {
+      "role": "brand-mark",
+      "coverage": "71%",
+      "bbox": {
+        "x": 14.361,
+        "y": 0.282,
+        "w": 2.154,
+        "h": 0.468
+      },
+      "fillColor": "FFFFFF",
+      "text": "TierMind"
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "file": "ppt/slides/slide1.xml",
+      "elementCount": 6,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        4277,
+        4257,
+        2000,
+        1777
+      ]
+    },
+    {
+      "index": 2,
+      "file": "ppt/slides/slide2.xml",
+      "elementCount": 8,
+      "colors": [
+        "FFFFFF",
+        "3D3D3D",
+        "000000"
+      ],
+      "fontSizes": [
+        3758,
+        2877,
+        2539,
+        2000
+      ]
+    },
+    {
+      "index": 3,
+      "file": "ppt/slides/slide3.xml",
+      "elementCount": 24,
+      "colors": [
+        "0E59C2",
+        "FFFFFF",
+        "6D9BCC",
+        "0F52A4",
+        "FEFEFE"
+      ],
+      "fontSizes": [
+        3382,
+        2877,
+        2539,
+        2348,
+        2000
+      ]
+    },
+    {
+      "index": 4,
+      "file": "ppt/slides/slide4.xml",
+      "elementCount": 45,
+      "colors": [
+        "0F52A4",
+        "D0EAF8",
+        "7DD5FF",
+        "FFFFFF",
+        "6D9BCC"
+      ],
+      "fontSizes": [
+        3708,
+        2877,
+        2539,
+        2348,
+        2000,
+        1851
+      ]
+    },
+    {
+      "index": 5,
+      "file": "ppt/slides/slide5.xml",
+      "elementCount": 2,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        5221,
+        2000
+      ]
+    },
+    {
+      "index": 6,
+      "file": "ppt/slides/slide6.xml",
+      "elementCount": 24,
+      "colors": [
+        "FFFFFF",
+        "333333",
+        "A6A6A6",
+        "3D3D3D",
+        "000000"
+      ],
+      "fontSizes": [
+        3382,
+        3104,
+        2877,
+        2539,
+        2328,
+        2069
+      ]
+    },
+    {
+      "index": 7,
+      "file": "ppt/slides/slide7.xml",
+      "elementCount": 38,
+      "colors": [
+        "454545",
+        "FFFFFF",
+        "0A69E7",
+        "D62B2B",
+        "0E59C2"
+      ],
+      "fontSizes": [
+        3382,
+        3299,
+        2877,
+        2726,
+        2539,
+        2431
+      ]
+    },
+    {
+      "index": 8,
+      "file": "ppt/slides/slide8.xml",
+      "elementCount": 5,
+      "colors": [
+        "FFFFFF",
+        "0E59C2"
+      ],
+      "fontSizes": [
+        5521,
+        3230,
+        2000
+      ]
+    },
+    {
+      "index": 9,
+      "file": "ppt/slides/slide9.xml",
+      "elementCount": 48,
+      "colors": [
+        "0E59C2",
+        "FFFFFF",
+        "000000",
+        "6D9BCC",
+        "0F52A4"
+      ],
+      "fontSizes": [
+        2900,
+        2877,
+        2539,
+        2499,
+        2300,
+        2059
+      ]
+    },
+    {
+      "index": 10,
+      "file": "ppt/slides/slide10.xml",
+      "elementCount": 48,
+      "colors": [
+        "0E59C2",
+        "FFFFFF",
+        "000000",
+        "6D9BCC",
+        "0F52A4"
+      ],
+      "fontSizes": [
+        2900,
+        2877,
+        2539,
+        2499,
+        2300,
+        2059
+      ]
+    },
+    {
+      "index": 11,
+      "file": "ppt/slides/slide11.xml",
+      "elementCount": 48,
+      "colors": [
+        "0E59C2",
+        "FFFFFF",
+        "6D9BCC",
+        "0F52A4",
+        "000000"
+      ],
+      "fontSizes": [
+        2900,
+        2877,
+        2539,
+        2499,
+        2300,
+        2059
+      ]
+    },
+    {
+      "index": 12,
+      "file": "ppt/slides/slide12.xml",
+      "elementCount": 2,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        4921,
+        2000
+      ]
+    },
+    {
+      "index": 13,
+      "file": "ppt/slides/slide13.xml",
+      "elementCount": 70,
+      "colors": [
+        "0E59C2",
+        "FFFFFF",
+        "606060",
+        "6D9BCC",
+        "0F52A4"
+      ],
+      "fontSizes": [
+        3000,
+        2877,
+        2817,
+        2800,
+        2539,
+        2499
+      ]
+    },
+    {
+      "index": 14,
+      "file": "ppt/slides/slide14.xml",
+      "elementCount": 3,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        5422,
+        2821,
+        2000
+      ]
+    },
+    {
+      "index": 15,
+      "file": "ppt/slides/slide15.xml",
+      "elementCount": 22,
+      "colors": [
+        "FFFFFF",
+        "0A69E7",
+        "28292B"
+      ],
+      "fontSizes": [
+        3303,
+        2877,
+        2539,
+        2480,
+        2213,
+        2177
+      ]
+    },
+    {
+      "index": 16,
+      "file": "ppt/slides/slide16.xml",
+      "elementCount": 107,
+      "colors": [
+        "000000",
+        "0A69E7",
+        "91D1FF",
+        "E5E7EB",
+        "E0E2E4"
+      ],
+      "fontSizes": [
+        2877,
+        2600,
+        2539,
+        2500,
+        2435,
+        2285
+      ]
+    },
+    {
+      "index": 17,
+      "file": "ppt/slides/slide17.xml",
+      "elementCount": 2,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        4921,
+        2000
+      ]
+    },
+    {
+      "index": 18,
+      "file": "ppt/slides/slide18.xml",
+      "elementCount": 103,
+      "colors": [
+        "FFFFFF",
+        "000000",
+        "3D3D3D",
+        "7DD5FF",
+        "D1D0CA"
+      ],
+      "fontSizes": [
+        2877,
+        2539,
+        2000,
+        1917,
+        1695,
+        1634
+      ]
+    },
+    {
+      "index": 19,
+      "file": "ppt/slides/slide19.xml",
+      "elementCount": 37,
+      "colors": [
+        "454545",
+        "B5B3B0",
+        "FFFFFF",
+        "D0EAF8",
+        "0F52A4"
+      ],
+      "fontSizes": [
+        2877,
+        2539,
+        2384,
+        2000,
+        1945,
+        1899
+      ]
+    },
+    {
+      "index": 20,
+      "file": "ppt/slides/slide20.xml",
+      "elementCount": 41,
+      "colors": [
+        "454545",
+        "FFFFFF",
+        "D0EAF8",
+        "B5B3B0",
+        "0E59C2"
+      ],
+      "fontSizes": [
+        2877,
+        2539,
+        2384,
+        2000,
+        1945,
+        1899
+      ]
+    },
+    {
+      "index": 21,
+      "file": "ppt/slides/slide21.xml",
+      "elementCount": 65,
+      "colors": [
+        "454545",
+        "3D3D3D",
+        "B5B3B0",
+        "0E59C2",
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        2877,
+        2539,
+        2384,
+        2000,
+        1945,
+        1930
+      ]
+    },
+    {
+      "index": 22,
+      "file": "ppt/slides/slide22.xml",
+      "elementCount": 39,
+      "colors": [
+        "0F52A4",
+        "3D3D3D",
+        "7DD5FF",
+        "FFFFFF",
+        "D0EAF8"
+      ],
+      "fontSizes": [
+        3200,
+        2877,
+        2539,
+        2498,
+        2258,
+        2000
+      ]
+    },
+    {
+      "index": 23,
+      "file": "ppt/slides/slide23.xml",
+      "elementCount": 22,
+      "colors": [
+        "3D3D3D",
+        "7DD5FF",
+        "FFFFFF",
+        "0F52A4"
+      ],
+      "fontSizes": [
+        4083,
+        3748,
+        2877,
+        2539,
+        2000
+      ]
+    },
+    {
+      "index": 24,
+      "file": "ppt/slides/slide24.xml",
+      "elementCount": 3,
+      "colors": [
+        "FFFFFF"
+      ],
+      "fontSizes": [
+        4921,
+        3821,
+        2000
+      ]
+    }
+  ]
+}

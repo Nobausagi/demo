@@ -1,0 +1,23 @@
+{
+  "name": "tiermind-slide",
+  "version": "1.0.0",
+  "description": "企業別レイアウトによるパワポスライド自動生成",
+  "main": "workflow.js",
+  "scripts": {
+    "workflow": "node workflow.js",
+    "analyze:tiermind": "node workflow.js analyze references/tiermind/生成AIリテラシー研修.pptx --company tiermind",
+    "init:tiermind": "node workflow.js init-skill references/tiermind/reference.pptx --company tiermind --force"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "optionalDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.0.0",
+    "sharp": "^0.34.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

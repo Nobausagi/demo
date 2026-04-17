@@ -1,0 +1,23 @@
+node_modules/
+output/*.pptx
+output/*.pdf
+output/*.jpg
+output/*.png
+scripts/__pycache__/
+references/*/refinements/
+.DS_Store
+
+# Pythonキャッシュ
+**/__pycache__/
+**/*.pyc
+
+# 機密ファイル除外
+references/*/*.pptx
+references/*/past-pptx/
+references/*/references/
+unpacked/
+briefs/tiermind-*.json
+plans/tiermind-*.json
+plans/tiermind-*.md
+intake/tiermind-*.json
+.venv-qa/

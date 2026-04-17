@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "author": "Company PPTX Workflow",
+  "colors": {
+    "primary": "1E3A5F",
+    "primaryDark": "14293F",
+    "secondary": "D9E2EC",
+    "accent": "E67E22",
+    "text": "1F2933",
+    "textMuted": "6B7280",
+    "textLight": "FFFFFF",
+    "bg": "FFFFFF",
+    "bgLight": "F7FAFC"
+  },
+  "fonts": {
+    "header": "Calibri",
+    "body": "Calibri",
+    "code": "Consolas"
+  },
+  "logo": null
+}

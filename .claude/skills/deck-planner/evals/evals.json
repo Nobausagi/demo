@@ -1,0 +1,101 @@
+{
+  "skill_name": "deck-planner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "acme向けにスライドを作りたいです。来週、中小企業の経営者5名に対して生成AI導入の提案プレゼンをします。最終的には「まず小さく試してみよう」と思ってもらえるような内容にしたいです。10枚前後でお願いします。",
+      "expected_output": "逆質問（5問まとめて）→スキル図の提示→ユーザー承認→decks/acme-{slug}.js の生成",
+      "files": [],
+      "assertions": [
+        {
+          "name": "スキル図が出力される",
+          "description": "skill-map.txt が生成され、スキル図の形式（━線・#番号・パターン名）が含まれる"
+        },
+        {
+          "name": "deck.js が生成される",
+          "description": "deck.js ファイルが生成され、module.exports = { company, output, slides } の形式になっている"
+        },
+        {
+          "name": "ゴールから逆算した構成",
+          "description": "「まず小さく試してみよう」というゴールに対応した closing / CTA が最終スライドに含まれる"
+        },
+        {
+          "name": "枚数が適切",
+          "description": "slides 配列が 8〜12 枚の範囲に収まっている"
+        },
+        {
+          "name": "提案型アウトライン",
+          "description": "課題定義・解決策・ROI/効果・CTA の流れ（proposal 型）になっている"
+        },
+        {
+          "name": "company が acme",
+          "description": "deck.js の company フィールドが 'acme' になっている"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "社内向けの月次報告スライドを作って。会社はacmeで、来週の経営会議用。今月のAI研修事業の進捗を報告して、来月の予算増額を承認してもらいたい。枚数はおまかせで。",
+      "expected_output": "逆質問（不足情報があれば）→スキル図（internal型）→deck.js生成",
+      "files": [],
+      "assertions": [
+        {
+          "name": "スキル図が出力される",
+          "description": "skill-map.txt が生成され、スキル図の形式（━線・#番号・パターン名）が含まれる"
+        },
+        {
+          "name": "deck.js が生成される",
+          "description": "deck.js ファイルが生成され、module.exports = { company, output, slides } の形式になっている"
+        },
+        {
+          "name": "承認系CTA",
+          "description": "closing スライドに「予算増額」「承認」に関連する内容が含まれる"
+        },
+        {
+          "name": "社内報告型の構成",
+          "description": "stats（実績）や timeline（今後の計画）など internal 型アウトラインに沿ったパターンが使われている"
+        },
+        {
+          "name": "company が acme",
+          "description": "deck.js の company フィールドが 'acme' になっている"
+        },
+        {
+          "name": "枚数が適切",
+          "description": "slides 配列が 6〜10 枚の範囲に収まっている"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "acmeの会社紹介デッキを作ってください。スタートアップのイベントで投資家向けにピッチする用途です。会社のビジョン・サービス・実績を伝えて、面談のアポを取りたいです。",
+      "expected_output": "逆質問→スキル図（introduction型）→deck.js生成",
+      "files": [],
+      "assertions": [
+        {
+          "name": "スキル図が出力される",
+          "description": "skill-map.txt が生成され、スキル図の形式（━線・#番号・パターン名）が含まれる"
+        },
+        {
+          "name": "deck.js が生成される",
+          "description": "deck.js ファイルが生成され、module.exports = { company, output, slides } の形式になっている"
+        },
+        {
+          "name": "面談アポCTA",
+          "description": "closing スライドに面談・アポ依頼のメッセージが含まれる"
+        },
+        {
+          "name": "ピッチ型の構成",
+          "description": "accent-message（ビジョン）・stats（実績/市場）・three-col（サービス）のいずれかが含まれる"
+        },
+        {
+          "name": "company が acme",
+          "description": "deck.js の company フィールドが 'acme' になっている"
+        },
+        {
+          "name": "枚数が適切",
+          "description": "slides 配列が 8〜12 枚の範囲に収まっている"
+        }
+      ]
+    }
+  ]
+}

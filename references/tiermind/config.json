@@ -1,0 +1,78 @@
+{
+  "name": "tiermind",
+  "author": "tiermind",
+  "colors": {
+    "primary": "4F81BD",
+    "primaryDark": "1F497D",
+    "secondary": "EEECE1",
+    "accent": "C0504D",
+    "text": "1F2933",
+    "textMuted": "6B7280",
+    "textLight": "FFFFFF",
+    "bg": "FFFFFF",
+    "bgLight": "FFFFFF"
+  },
+  "fonts": {
+    "header": "Noto Sans JP Bold",
+    "body": "Noto Sans Kannada"
+  },
+  "logo": null,
+  "_meta": {
+    "source": "auto-extracted",
+    "raw_theme_colors": {
+      "dk1": "000000",
+      "lt1": "FFFFFF",
+      "dk2": "1F497D",
+      "lt2": "EEECE1",
+      "accent1": "4F81BD",
+      "accent2": "C0504D",
+      "accent3": "9BBB59",
+      "accent4": "8064A2",
+      "accent5": "4BACC6",
+      "accent6": "F79646"
+    },
+    "font_candidates": [
+      {
+        "font": "Noto Sans JP Bold",
+        "count": 299,
+        "weightedCount": 6505
+      },
+      {
+        "font": "Helvetica World Bold",
+        "count": 72,
+        "weightedCount": 1719
+      },
+      {
+        "font": "Noto Sans Kannada",
+        "count": 20,
+        "weightedCount": 397
+      },
+      {
+        "font": "Noto Sans JP",
+        "count": 18,
+        "weightedCount": 360
+      },
+      {
+        "font": "Ubuntu",
+        "count": 13,
+        "weightedCount": 343
+      },
+      {
+        "font": "Noto Sans JP Medium",
+        "count": 3,
+        "weightedCount": 67
+      },
+      {
+        "font": "Ubuntu Bold",
+        "count": 3,
+        "weightedCount": 75
+      }
+    ]
+  },
+  "sourcePptx": "/Users/kawaguchimasashi/claude_dev/TierMind/slide_/references/tiermind/past-pptx/生成AIリテラシー研修.pptx",
+  "referencePptxs": [
+    "/Users/kawaguchimasashi/claude_dev/TierMind/slide_/references/tiermind/past-pptx/生成AIリテラシー研修.pptx"
+  ],
+  "pastPptxDir": "references/tiermind/past-pptx",
+  "referenceArchiveDir": "references/tiermind/references"
+}
